@@ -21,4 +21,8 @@ after 1 day primary working fine now what to do how to make this again primary?
 syntax gap how to check?
 when to take backup or not?
 when to rebuild? - if failover happened mostly we have to rebuild the database? 
- 
+Where is your project?
+are u working with domestic client and international?
+whati is you day to day activity?
+Your FRA and ARchive is getting 100% what will be your take?
+   
