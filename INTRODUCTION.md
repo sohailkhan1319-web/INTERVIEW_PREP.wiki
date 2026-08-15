@@ -5,7 +5,7 @@ Ans -
 
 2. TNS and SSH , service Name & database name are same or difference can be, user and schema difference , 
 
-3. data guard - bareminimum to setup the dataguard how many parameters we have to take care?
+3. data guard - bareminimum to setup the dataguard how many parameters we have to take care? - 
 Dataguard setup - how to check how many standby database we have?
 This is the ip address given by manmager and how to check which one is primary or standby?
 Primary and standby - in standby MRP process is running or not if not then how to start?
